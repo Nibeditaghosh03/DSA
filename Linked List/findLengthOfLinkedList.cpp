@@ -11,7 +11,7 @@ struct ListNode {
     }
 };
 
-// Function to find length of loop
+
 int countLoopLength(ListNode* slow, ListNode* fast) {
     int cnt = 1;
 
